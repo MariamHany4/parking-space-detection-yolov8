@@ -8,6 +8,27 @@ This project uses object detection to identify parking spaces in images and vide
 
 The goal is to explore the complete object detection workflow, from preparing and understanding the dataset to training the model and evaluating its predictions.
 
+## Live Demo
+
+The application is deployed on Streamlit and is available here:
+
+**[Parking Spot Finder – Live Application](https://mariamhany4-parking-space-detection-yolov8-app-erd4tp.streamlit.app/)**
+
+## Application Screenshots
+
+### Home
+![Home](assets/screenshots/home.png)
+
+### Image Detection
+![Image Detection](assets/screenshots/image_detection.png)
+
+![Image Detection Results](assets/screenshots/image_detection2.png)
+
+### Video Detection
+![Video Detection](assets/screenshots/video_detection.png)
+
+![Video Detection Results](assets/screenshots/video_detection2.png)
+
 ## Dataset
 
 The project uses a custom parking space detection dataset from Roboflow.
@@ -88,6 +109,13 @@ parking-space-detection-yolov8/
 │   └── videos/
 │
 └── assets/
+    ├── screenshots/
+    │   ├── home.png
+    │   ├── image_detection.png
+    │   ├── image_detection2.png
+    │   ├── video_detection.png
+    │   └── video_detection2.png
+    │
     └── sample_predictions/
 ```
 
