@@ -1,11 +1,15 @@
+
 streamlit>=1.40,<1.50
-ultralytics>=8.3
-opencv-python-headless
-numpy
+ultralytics>=8.3,<9.0
+
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+
 pandas
 pillow
+altair>=5.5.0
 
-# CPU-only PyTorch keeps the install small on Streamlit Community Cloud
+# CPU-only PyTorch
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch
 torchvision
