@@ -1,0 +1,13 @@
+names:
+- empty
+- occupied
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: parking-space-ipm1b
+  url: https://universe.roboflow.com/muhammad-syihab-bdynf/parking-space-ipm1b/dataset/4
+  version: 4
+  workspace: muhammad-syihab-bdynf
+test: ../test/images
+train: ../train/images
+val: ../valid/images

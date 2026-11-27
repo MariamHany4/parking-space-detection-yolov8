@@ -24,8 +24,8 @@ TAKEN_CLASSES = ("occupied",)
 
 # Colours are defined in RGB because that is what the web UI uses,
 # and flipped to BGR only at the moment we draw with OpenCV.
-FREE_RGB = (31, 138, 91)
-TAKEN_RGB = (194, 59, 34)
+FREE_RGB = (61, 245, 167)
+TAKEN_RGB = (255, 92, 92)
 
 FREE_BGR = FREE_RGB[::-1]
 TAKEN_BGR = TAKEN_RGB[::-1]
@@ -195,7 +195,7 @@ def draw_detections(
             (x1 + pad, tag_bottom - baseline - pad),
             cv2.FONT_HERSHEY_SIMPLEX,
             font_scale,
-            (255, 255, 255),
+            (11, 14, 19),
             text_thickness,
             cv2.LINE_AA,
         )

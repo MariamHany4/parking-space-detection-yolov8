@@ -1,27 +1,32 @@
-# Parking Space Detection Using YOLOv8
+# Parking Space Detection using YOLOv8
 
-A computer vision project for detecting parking spaces using YOLOv8. The project covers dataset exploration, annotation visualization, model training, evaluation, and inference on images and videos.
+A Computer Vision project for detecting parking spaces using YOLOv8. The project covers dataset exploration, annotation visualization, model training, evaluation, and inference through a Python application.
 
-## Overview
+## Project Overview
 
-This project uses the YOLOv8 Nano model (`yolov8n.pt`) as a starting point and fine-tunes it on a parking space detection dataset.
+This project uses object detection to identify parking spaces in images and videos. It uses a YOLOv8 model fine-tuned on a custom parking space dataset.
 
-The workflow includes inspecting the dataset, visualizing bounding box annotations, training the model, evaluating its performance on a separate test split, and running predictions on new images and videos.
+The goal is to explore the complete object detection workflow, from preparing and understanding the dataset to training the model and evaluating its predictions.
 
 ## Dataset
 
-The dataset was obtained from [Roboflow](https://roboflow.com/) and downloaded in YOLOv8 format.
+The project uses a custom parking space detection dataset from Roboflow.
 
-It contains three splits:
-- Training
-- Validation
-- Testing
+- **Workspace:** `muhammad-syihab-bdynf`
+- **Project:** `parking-space-ipm1b`
+- **Version:** 4
+- **Format:** YOLOv8
+- **Splits:** Training, Validation, and Testing
 
-The notebook includes code to inspect the dataset structure, examine annotation files, check class information, and visualize bounding boxes on sample images.
+The dataset is downloaded and prepared in YOLOv8 format, with images and corresponding annotation files.
+
+The dataset is not included in this repository. Refer to the original Roboflow project to access it.
 
 ## Model Training
 
-The project uses YOLOv8 Nano with the following configuration:
+The project uses the pretrained `yolov8n.pt` model as the starting point and fine-tunes it on the parking space dataset.
+
+### Training Configuration
 
 | Parameter | Value |
 |---|---|
@@ -33,43 +38,92 @@ The project uses YOLOv8 Nano with the following configuration:
 | Patience | 20 |
 | Random Seed | 42 |
 
-The best-performing checkpoint is saved as `best.pt`.
+Training includes validation and automatic generation of performance plots.
 
 ## Evaluation
 
-The trained model is evaluated using the test split.
-
-The evaluation includes:
+The model is evaluated on the test set using standard object detection metrics:
 
 - Precision
 - Recall
 - mAP@50
 - mAP@50-95
-- Confusion Matrix
-- Precision-Recall Curve
-- F1 Curve
 
-## Inference
-
-The trained model can be used to detect parking spaces in:
-
-- Individual images
-- Video files
-
-Predictions are saved using the Ultralytics prediction pipeline.
+Training and evaluation visualizations are available in the `runs/` directory.
 
 ## Project Structure
 
 ```text
 parking-space-detection-yolov8/
 │
-├── parking_space_detection.ipynb
+├── app.py
+├── utils.py
 ├── README.md
-└── runs/
-    └── detect/
-        └── yolov8n_custom/
-            ├── weights/
-            │   ├── best.pt
-            │   └── last.pt
-            └── results.png
+├── requirements.txt
+├── .gitignore
+│
+├── notebooks/
+│   └── parking_space_detection.ipynb
+│
+├── configs/
+│   └── data.yaml
+│
+├── models/
+│   └── best.pt
+│
+├── runs/
+│   └── detect/
+│       └── yolov8n_custom/
+│           ├── results.png
+│           ├── confusion_matrix.png
+│           ├── confusion_matrix_normalized.png
+│           ├── BoxPR_curve.png
+│           ├── BoxF1_curve.png
+│           ├── BoxP_curve.png
+│           ├── BoxR_curve.png
+│           └── results.csv
+│
+├── predictions/
+│   ├── images/
+│   └── videos/
+│
+└── assets/
+    └── sample_predictions/
 ```
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/MariamHany4/parking-space-detection-yolov8.git
+
+cd parking-space-detection-yolov8
+```
+
+Install the required dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+## Running the Application
+
+Run the application using:
+
+```bash
+python app.py
+```
+
+## Training
+
+The training and experimentation workflow is documented in the Jupyter notebook under `notebooks/`.
+
+The notebook covers dataset inspection, annotation visualization, model training, validation, testing, and prediction.
+
+## Future Improvements
+
+- Improve detection performance under different lighting and parking conditions.
+- Test the model on additional parking environments.
+- Extend the system toward real-time parking occupancy monitoring.
+- Integrate parking space tracking and availability information.
