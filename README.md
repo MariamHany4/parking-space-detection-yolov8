@@ -12,7 +12,7 @@ The goal is to explore the complete object detection workflow, from preparing an
 
 The application is deployed on Streamlit and is available here:
 
-**[Parking Spot Finder – Live Application](https://mariamhany4-parking-space-detection-yolov8-app-erd4tp.streamlit.app/)**
+**[Parking Spot Finder – Live Application](https://mariamhany4-parking-space-detection-yolov8-app-ao3kes.streamlit.app/)**
 
 ## Application Screenshots
 
