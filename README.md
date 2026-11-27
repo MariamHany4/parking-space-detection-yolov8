@@ -22,12 +22,8 @@ The application is deployed on Streamlit and is available here:
 ### Image Detection
 ![Image Detection](assets/screenshots/image_detection.png)
 
-![Image Detection Results](assets/screenshots/image_detection2.png)
-
 ### Video Detection
 ![Video Detection](assets/screenshots/video_detection.png)
-
-![Video Detection Results](assets/screenshots/video_detection2.png)
 
 ## Dataset
 
