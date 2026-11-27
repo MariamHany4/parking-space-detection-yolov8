@@ -1,0 +1,11 @@
+streamlit>=1.40,<1.50
+ultralytics>=8.3
+opencv-python-headless
+numpy
+pandas
+pillow
+
+# CPU-only PyTorch keeps the install small on Streamlit Community Cloud
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
